@@ -23,7 +23,7 @@ print
 print "Author   : VALHALLA"
 print "Telegram : https://t.me/ValhallaOps"
 print "Version   : 1.00"
-print "Note : For educational purposes only"
+print "Note : Wifi Jammer - For educational purposes only"
 print
 ip = raw_input("IP Target : ")
 port = input("Port       : ")
